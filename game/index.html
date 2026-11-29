@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #141021; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #1b2a4a; }
+  #hint { color: #cfc8e8; font: 14px Georgia, serif; text-align: center; padding: 8px 12px 12px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Ember Clash — two fighters, one keyboard. P1: A/D move, W jump, S block, F jab, G kick, H Ember Bolt. P2: arrows, comma / period / slash. Mouse clicks the menu. P pauses, R rematches, M mutes.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
